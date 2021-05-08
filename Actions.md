@@ -104,6 +104,7 @@ key:
 ```
 * **permission:** Die Permission oder der Gruppen-Name.
 * **action:** `add`, `remove`, `add_group`, `remove_group` - Was passieren soll.
+## Reset IBC
 ## Show IBC 
 
 ## Spawn Mob
