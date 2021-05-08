@@ -65,6 +65,7 @@ key:
 * **item:** Das Item. Kann ein Vanilla-Item-Name sein oder ein Custom-Item. 
 * **amount:** Die Menge des Items. Default = 1.
 * **chance:** Ein Wert von 0 bis 100, der die Chance angibt mit der dieses Item erhalten werden kann. Default = 100.
+# Hide IBC
 ## Message
 Sendet eine Nachricht an den Spieler. 
 
@@ -102,7 +103,8 @@ key:
   action: <action>
 ```
 * **permission:** Die Permission oder der Gruppen-Name.
-* **action:** `add`, `remove`, `add_group`, `remove_group` - Was passieren soll. 
+* **action:** `add`, `remove`, `add_group`, `remove_group` - Was passieren soll.
+## Show IBC 
 ## Spawn Mob
 Spawnt einen Mob oder NPC.
 
