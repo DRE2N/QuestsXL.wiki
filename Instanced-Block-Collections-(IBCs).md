@@ -6,7 +6,7 @@ IBCs sind ein sehr mächtiges Werkzeug, jedoch vielleicht nicht ganz einfach zu 
 Jede IBC besitzt drei Zustände, von denen sich zwei speichern lassen. Der dritte Zustand ist die Realität der Welt auf dem Server.
 * **Shown:** Dieser Zustand ist für den Spieler sichtbar, nachdem die [Show IBC](https://github.com/DRE2N/QuestsXL/wiki/Actions#show-ibc)-Action genutzt wurde.
 * **Hidden:** Dieser Zustand ist für den Spieler sichtbar, nachdem die [Hide IBC](https://github.com/DRE2N/QuestsXL/wiki/Actions#hide-ibc)-Action genutzt wurde.
-* **Reset:** Dies ist der reale Zustand der Welt und gleichzeitig auch der Startzustand. Dieser kann auch mit der [Reset IBC](https://github.com/DRE2N/QuestsXL/wiki/Actions#reset-ibc)-Action erzwungen werden.
+* **Reset:** Dies ist der reale Zustand der Welt und gleichzeitig auch der Zustand, den alle anderen Spieler sehen. Dieser kann auch mit der [Reset IBC](https://github.com/DRE2N/QuestsXL/wiki/Actions#reset-ibc)-Action erzwungen werden.
 
 # Erstellung
 IBCs werden inGame erstellt. IBCs haben eine ID und können von mehreren Quests genutzt werden. Sollten mehrere IBCs auf einmal angezeigt werden, wird der Spieler immer die IBC sehen, die er zuletzt gesendet bekommen hat. 
