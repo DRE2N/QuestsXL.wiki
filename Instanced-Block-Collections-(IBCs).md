@@ -27,3 +27,5 @@ Bis zum eingeben von /q ibc save können noch alle Änderungen vorgenommen werde
 * **/q ibc show <Name>** - Zeigt den "Shown"-Zustand einer IBC an.
 * **/q ibc hide <Name>** - Zeigt den "Hidden"-Zustand einer IBC an.
 * **/q ibc reset <Name>** - Zeigt den "Reset"-Zustand einer IBC an.
+
+Solltest du eine IBC löschen wollen wende dich bitte an einen Admin. 
